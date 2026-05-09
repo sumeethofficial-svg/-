@@ -12,26 +12,9 @@ A command-line tool that takes an interview transcript and produces a structured
 pip install google-generativeai
 ```
 
-### 2. Set your API key
 
-Get a free key at **https://aistudio.google.com** → Get API key.
 
-```bash
-export GEMINI_API_KEY=your_key_here
-```
-
-Or create a `.env` file (do **not** commit this):
-```
-GEMINI_API_KEY=your_key_here
-```
-
-And load it before running:
-```bash
-source .env  # if you export it inside the file
-# or use python-dotenv if you prefer
-```
-
-### 3. Run the script
+### 2. Run the script
 
 ```bash
 python summarizer.py sample_transcript_assignment_1.txt
